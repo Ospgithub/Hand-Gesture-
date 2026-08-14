@@ -1,0 +1,19 @@
+# GestureControl — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core computer vision & hand tracking
+opencv-python>=4.8.0
+mediapipe>=0.10.30
+
+# Image processing (Tkinter frame rendering)
+Pillow>=10.0.0
+
+# Numerical operations (used by MediaPipe / OpenCV internally)
+numpy>=1.24.0
+
+# System actions — keyboard shortcuts & screenshots
+pyautogui>=0.9.54
+
+# Windows volume control (optional — comment out if not on Windows)
+pycaw>=20240326
+comtypes>=1.4.1
